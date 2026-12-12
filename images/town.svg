@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 80" role="img">
+<title>마을·도시 임시 그림</title>
+<rect width="120" height="80" fill="#fce7f3"/><rect y="66" width="120" height="14" fill="#fbcfe8"/>
+<rect x="12" y="40" width="26" height="26" fill="#f472b6"/><path d="M8 42 L25 28 L42 42Z" fill="#be185d"/>
+<rect x="46" y="30" width="26" height="36" fill="#fb7185"/><path d="M42 32 L59 18 L76 32Z" fill="#9f1239"/>
+<rect x="80" y="44" width="28" height="22" fill="#f9a8d4"/><path d="M76 46 L94 32 L112 46Z" fill="#be185d"/>
+<g fill="#fff7ed"><rect x="20" y="48" width="6" height="8"/><rect x="54" y="40" width="6" height="8"/><rect x="88" y="50" width="6" height="8"/></g>
+</svg>

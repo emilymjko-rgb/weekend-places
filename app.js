@@ -65,8 +65,16 @@ function showRegion(region) {
     const card = document.createElement("article");
     card.className = `card ${rainbow(index)}`;
     card.innerHTML = `
+      <img class="thumb" alt="" loading="lazy">
       <div class="card-top"><span class="kind"></span><h2></h2></div>
       <div class="card-body"><p></p><a target="_blank" rel="noopener">자세히 보기 →</a></div>`;
+    const thumb = card.querySelector(".thumb");
+    if (p.image) {
+      thumb.src = p.image;
+      thumb.addEventListener("error", () => thumb.remove()); // 그림이 안 열려도 카드는 그대로
+    } else {
+      thumb.remove();
+    }
     card.querySelector(".kind").textContent = p.kind;
     card.querySelector("h2").textContent = p.name;
     card.querySelector("p").textContent = p.desc;
