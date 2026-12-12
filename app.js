@@ -17,8 +17,14 @@ L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
   attribution: "&copy; OpenStreetMap",
 }).addTo(map);
 const markerLayer = L.layerGroup().addTo(map);
-const pinIcon = (active) =>
-  L.divIcon({ className: "", html: `<div class="pin${active ? " active" : ""}"></div>`, iconSize: [18, 18] });
+// 무지개 7색 중 몇 번째 색인지 (0~6 → c1~c7)
+const rainbow = (i) => `c${(i % 7) + 1}`;
+const pinIcon = (active, i) =>
+  L.divIcon({
+    className: "",
+    html: `<div class="pin ${rainbow(i)}${active ? " active" : ""}"></div>`,
+    iconSize: [18, 18],
+  });
 
 let entries = []; // { place, card, marker }
 
@@ -26,7 +32,7 @@ function select(entry) {
   for (const e of entries) {
     const on = e === entry;
     e.card.classList.toggle("active", on);
-    e.marker.setIcon(pinIcon(on));
+    e.marker.setIcon(pinIcon(on, e.index));
   }
   map.setView(entry.marker.getLatLng(), Math.max(map.getZoom(), 13));
   entry.marker.openPopup();
@@ -36,6 +42,9 @@ function showRegion(region) {
   regionsEl.querySelectorAll("button").forEach((b) => {
     b.classList.toggle("active", b.textContent === region);
   });
+  // 지도 테두리 등이 고른 지역의 색을 따라가게 합니다
+  const ri = data.regions.indexOf(region);
+  document.documentElement.style.setProperty("--region", `var(--c${(ri % 7) + 1})`);
   const places = data.places.filter((p) => p.region === region);
   cardsEl.innerHTML = "";
   markerLayer.clearLayers();
@@ -49,9 +58,9 @@ function showRegion(region) {
   }
   statusEl.textContent = `${region}에서 갈 만한 곳 ${places.length}곳 · 카드를 누르면 지도에서 보여 드려요`;
 
-  for (const p of places) {
+  for (const [index, p] of places.entries()) {
     const card = document.createElement("article");
-    card.className = "card";
+    card.className = `card ${rainbow(index)}`;
     card.innerHTML = `
       <div class="card-top"><span class="kind"></span><h2></h2></div>
       <div class="card-body"><p></p><a target="_blank" rel="noopener">자세히 보기 →</a></div>`;
@@ -63,14 +72,14 @@ function showRegion(region) {
     link.addEventListener("click", (ev) => ev.stopPropagation());
     cardsEl.appendChild(card);
 
-    const marker = L.marker([p.lat, p.lng], { icon: pinIcon(false), title: p.name }).addTo(markerLayer);
+    const marker = L.marker([p.lat, p.lng], { icon: pinIcon(false, index), title: p.name }).addTo(markerLayer);
     const popup = document.createElement("div");
     popup.innerHTML = "<b></b><br><span></span>";
     popup.querySelector("b").textContent = p.name;
     popup.querySelector("span").textContent = p.desc;
     marker.bindPopup(popup);
 
-    const entry = { place: p, card, marker };
+    const entry = { place: p, card, marker, index };
     entries.push(entry);
     card.addEventListener("click", () => select(entry));
     marker.on("click", () => {
@@ -85,8 +94,9 @@ fetch("data/places.json")
   .then((res) => res.json())
   .then((json) => {
     data = json;
-    for (const region of data.regions) {
+    for (const [i, region] of data.regions.entries()) {
       const btn = document.createElement("button");
+      btn.className = rainbow(i);
       btn.textContent = region;
       btn.addEventListener("click", () => showRegion(region));
       regionsEl.appendChild(btn);
