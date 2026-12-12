@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 80" role="img">
+<title>박물관 임시 그림</title>
+<rect width="120" height="80" fill="#e0e7ff"/><rect y="64" width="120" height="16" fill="#c7d2fe"/>
+<path d="M20 34 L60 14 L100 34Z" fill="#6366f1"/><rect x="24" y="34" width="72" height="6" fill="#4f46e5"/>
+<g fill="#eef2ff" stroke="#6366f1" stroke-width="1.5"><rect x="30" y="40" width="8" height="24"/><rect x="48" y="40" width="8" height="24"/><rect x="64" y="40" width="8" height="24"/><rect x="82" y="40" width="8" height="24"/></g>
+<rect x="22" y="64" width="76" height="5" fill="#4f46e5"/>
+</svg>

@@ -14,7 +14,9 @@
       "kind": "궁궐",
       "source": "https://ko.wikipedia.org/wiki/경복궁",
       "lat": 37.57861,
-      "lng": 126.97722
+      "lng": 126.97722,
+      "indoor": false,
+      "image": "images/palace.svg"
     },
     {
       "region": "서울",
@@ -23,7 +25,9 @@
       "kind": "궁궐",
       "source": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%EC%9D%98_%EA%B4%80%EA%B4%91",
       "lat": 37.57948,
-      "lng": 126.99118
+      "lng": 126.99118,
+      "indoor": false,
+      "image": "images/palace.svg"
     },
     {
       "region": "서울",
@@ -32,7 +36,9 @@
       "kind": "마을",
       "source": "https://ko.wikipedia.org/wiki/북촌_한옥마을",
       "lat": 37.58306,
-      "lng": 126.98361
+      "lng": 126.98361,
+      "indoor": false,
+      "image": "images/town.svg"
     },
     {
       "region": "서울",
@@ -41,7 +47,9 @@
       "kind": "전망대",
       "source": "https://ko.wikipedia.org/wiki/N서울타워",
       "lat": 37.55143,
-      "lng": 126.988
+      "lng": 126.988,
+      "indoor": false,
+      "image": "images/town.svg"
     },
     {
       "region": "서울",
@@ -50,7 +58,9 @@
       "kind": "박물관",
       "source": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%EC%9D%98_%EB%B0%95%EB%AC%BC%EA%B4%80%EA%B3%BC_%EB%AF%B8%EC%88%A0%EA%B4%80_%EB%AA%A9%EB%A1%9D",
       "lat": 37.52393,
-      "lng": 126.98049
+      "lng": 126.98049,
+      "indoor": true,
+      "image": "images/museum.svg"
     },
     {
       "region": "서울",
@@ -59,7 +69,9 @@
       "kind": "산",
       "source": "https://ko.wikipedia.org/wiki/북한산",
       "lat": 37.6608,
-      "lng": 126.9933
+      "lng": 126.9933,
+      "indoor": false,
+      "image": "images/mountain.svg"
     },
     {
       "region": "부산",
@@ -68,7 +80,9 @@
       "kind": "바다",
       "source": "https://ko.wikipedia.org/wiki/해운대",
       "lat": 35.16083,
-      "lng": 129.16389
+      "lng": 129.16389,
+      "indoor": false,
+      "image": "images/sea.svg"
     },
     {
       "region": "부산",
@@ -77,7 +91,9 @@
       "kind": "바다",
       "source": "https://ko.wikipedia.org/wiki/수영구",
       "lat": 35.15426,
-      "lng": 129.12049
+      "lng": 129.12049,
+      "indoor": false,
+      "image": "images/sea.svg"
     },
     {
       "region": "부산",
@@ -86,7 +102,9 @@
       "kind": "명승",
       "source": "https://ko.wikipedia.org/wiki/태종대",
       "lat": 35.05361,
-      "lng": 129.08583
+      "lng": 129.08583,
+      "indoor": false,
+      "image": "images/sea.svg"
     },
     {
       "region": "부산",
@@ -95,7 +113,9 @@
       "kind": "마을",
       "source": "https://ko.wikipedia.org/wiki/부산광역시",
       "lat": 35.097,
-      "lng": 129.009
+      "lng": 129.009,
+      "indoor": false,
+      "image": "images/town.svg"
     },
     {
       "region": "부산",
@@ -104,7 +124,9 @@
       "kind": "시장",
       "source": "https://ko.wikipedia.org/wiki/부산광역시의_시장_목록",
       "lat": 35.09667,
-      "lng": 129.03
+      "lng": 129.03,
+      "indoor": true,
+      "image": "images/town.svg"
     },
     {
       "region": "부산",
@@ -113,7 +135,9 @@
       "kind": "사찰",
       "source": "https://ko.wikipedia.org/wiki/해동용궁사",
       "lat": 35.18806,
-      "lng": 129.22306
+      "lng": 129.22306,
+      "indoor": false,
+      "image": "images/palace.svg"
     },
     {
       "region": "강릉",
@@ -122,7 +146,9 @@
       "kind": "누각",
       "source": "https://ko.wikipedia.org/wiki/경포대",
       "lat": 37.795,
-      "lng": 128.89667
+      "lng": 128.89667,
+      "indoor": false,
+      "image": "images/palace.svg"
     },
     {
       "region": "강릉",
@@ -131,7 +157,9 @@
       "kind": "고택",
       "source": "https://ko.wikipedia.org/wiki/오죽헌",
       "lat": 37.77944,
-      "lng": 128.87806
+      "lng": 128.87806,
+      "indoor": false,
+      "image": "images/palace.svg"
     },
     {
       "region": "강릉",
@@ -140,7 +168,9 @@
       "kind": "고택",
       "source": "https://ko.wikipedia.org/wiki/선교장",
       "lat": 37.78667,
-      "lng": 128.88511
+      "lng": 128.88511,
+      "indoor": false,
+      "image": "images/palace.svg"
     },
     {
       "region": "강릉",
@@ -149,7 +179,9 @@
       "kind": "바다",
       "source": "https://ko.wikipedia.org/wiki/정동진",
       "lat": 37.69136,
-      "lng": 129.03332
+      "lng": 129.03332,
+      "indoor": false,
+      "image": "images/sea.svg"
     },
     {
       "region": "강릉",
@@ -158,7 +190,9 @@
       "kind": "바다",
       "source": "https://ko.wikipedia.org/wiki/안목해변",
       "lat": 37.77346,
-      "lng": 128.94726
+      "lng": 128.94726,
+      "indoor": false,
+      "image": "images/sea.svg"
     },
     {
       "region": "천안",
@@ -167,7 +201,9 @@
       "kind": "박물관",
       "source": "https://ko.wikipedia.org/wiki/독립기념관_(대한민국)",
       "lat": 36.78358,
-      "lng": 127.22297
+      "lng": 127.22297,
+      "indoor": true,
+      "image": "images/museum.svg"
     },
     {
       "region": "천안",
@@ -176,7 +212,9 @@
       "kind": "사찰",
       "source": "https://ko.wikipedia.org/wiki/각원사",
       "lat": 36.83454,
-      "lng": 127.19649
+      "lng": 127.19649,
+      "indoor": false,
+      "image": "images/palace.svg"
     },
     {
       "region": "천안",
@@ -185,7 +223,9 @@
       "kind": "공원",
       "source": "https://ko.wikipedia.org/wiki/천안삼거리",
       "lat": 36.78544,
-      "lng": 127.1665
+      "lng": 127.1665,
+      "indoor": false,
+      "image": "images/park.svg"
     },
     {
       "region": "천안",
@@ -194,7 +234,9 @@
       "kind": "박물관",
       "source": "https://ko.wikipedia.org/wiki/천안박물관",
       "lat": 36.78661,
-      "lng": 127.16336
+      "lng": 127.16336,
+      "indoor": true,
+      "image": "images/museum.svg"
     },
     {
       "region": "제주도",
@@ -203,7 +245,9 @@
       "kind": "산",
       "source": "https://ko.wikipedia.org/wiki/한라산",
       "lat": 33.36167,
-      "lng": 126.52917
+      "lng": 126.52917,
+      "indoor": false,
+      "image": "images/mountain.svg"
     },
     {
       "region": "제주도",
@@ -212,7 +256,9 @@
       "kind": "오름",
       "source": "https://ko.wikipedia.org/wiki/성산일출봉",
       "lat": 33.45853,
-      "lng": 126.94225
+      "lng": 126.94225,
+      "indoor": false,
+      "image": "images/mountain.svg"
     },
     {
       "region": "제주도",
@@ -221,7 +267,9 @@
       "kind": "해안",
       "source": "https://ko.wikipedia.org/wiki/섭지코지",
       "lat": 33.42404,
-      "lng": 126.93073
+      "lng": 126.93073,
+      "indoor": false,
+      "image": "images/sea.svg"
     },
     {
       "region": "제주도",
@@ -230,7 +278,9 @@
       "kind": "동굴",
       "source": "https://ko.wikipedia.org/wiki/제주_김녕굴과_만장굴",
       "lat": 33.52853,
-      "lng": 126.7715
+      "lng": 126.7715,
+      "indoor": true,
+      "image": "images/mountain.svg"
     },
     {
       "region": "제주도",
@@ -239,7 +289,9 @@
       "kind": "바다",
       "source": "https://ko.wikipedia.org/wiki/협재해수욕장",
       "lat": 33.3943,
-      "lng": 126.2399
+      "lng": 126.2399,
+      "indoor": false,
+      "image": "images/sea.svg"
     },
     {
       "region": "제주도",
@@ -248,7 +300,9 @@
       "kind": "폭포",
       "source": "https://ko.wikipedia.org/wiki/천지연폭포",
       "lat": 33.24694,
-      "lng": 126.55442
+      "lng": 126.55442,
+      "indoor": false,
+      "image": "images/sea.svg"
     },
     {
       "region": "제주도",
@@ -257,7 +311,9 @@
       "kind": "공원",
       "source": "https://ko.wikipedia.org/wiki/제주돌문화공원",
       "lat": 33.44857,
-      "lng": 126.65866
+      "lng": 126.65866,
+      "indoor": false,
+      "image": "images/park.svg"
     }
   ]
 }

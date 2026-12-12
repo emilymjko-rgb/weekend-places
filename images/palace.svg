@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 80" role="img">
+<title>전통 건물 임시 그림</title>
+<rect width="120" height="80" fill="#fef3c7"/><rect y="62" width="120" height="18" fill="#a7f3d0"/>
+<rect x="30" y="38" width="60" height="26" fill="#fde68a" stroke="#92400e" stroke-width="2"/>
+<path d="M18 40 Q60 22 102 40 L96 32 Q60 14 24 32Z" fill="#7c2d12"/><path d="M14 42 Q60 24 106 42" fill="none" stroke="#7c2d12" stroke-width="4" stroke-linecap="round"/>
+<rect x="52" y="46" width="16" height="18" fill="#b45309"/><circle cx="100" cy="16" r="7" fill="#fbbf24"/>
+</svg>

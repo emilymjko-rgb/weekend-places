@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 80" role="img">
+<title>바다 임시 그림</title>
+<rect width="120" height="80" fill="#e0f2fe"/><circle cx="92" cy="20" r="10" fill="#fde047"/>
+<path d="M0 48 Q15 40 30 48 T60 48 T90 48 T120 48 V80 H0Z" fill="#38bdf8"/>
+<path d="M0 60 Q15 52 30 60 T60 60 T90 60 T120 60 V80 H0Z" fill="#0ea5e9"/><path d="M0 70 Q15 63 30 70 T60 70 T90 70 T120 70 V80 H0Z" fill="#0284c7"/>
+</svg>
