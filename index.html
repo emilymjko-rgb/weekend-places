@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>주말 어디갈까</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -14,8 +15,10 @@
   <main>
     <nav id="regions" aria-label="지역 선택"></nav>
     <p id="status" class="status"></p>
+    <div id="map" aria-label="장소 지도"></div>
     <section id="cards" class="cards"></section>
   </main>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

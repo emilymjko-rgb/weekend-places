@@ -1,9 +1,15 @@
+/* 색은 모두 여기 파란색 계열 변수에서만 가져다 씁니다 */
 :root {
   --blue: #2563eb;
   --blue-dark: #1e40af;
+  --blue-soft: #dbeafe;
   --blue-light: #eff6ff;
-  --text: #1f2937;
-  --muted: #6b7280;
+  --bg: #f5f8ff;
+  --surface: #ffffff;
+  --text: #1e293b;
+  --muted: #64748b;
+  --shadow: 0 2px 10px rgba(30, 64, 175, 0.10);
+  --radius: 14px;
 }
 
 * { box-sizing: border-box; }
@@ -12,24 +18,25 @@ body {
   margin: 0;
   font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
   color: var(--text);
-  background: #f8fafc;
+  background: var(--bg);
 }
 
 header {
-  background: var(--blue);
-  color: white;
+  background: linear-gradient(135deg, var(--blue), var(--blue-dark));
+  color: var(--surface);
   text-align: center;
   padding: 48px 16px 40px;
 }
 header h1 { margin: 0 0 8px; font-size: 2.2rem; }
 .intro { margin: 0; font-size: 1.1rem; opacity: 0.9; }
 
-main { max-width: 960px; margin: 0 auto; padding: 24px 16px 48px; }
+main { max-width: 1000px; margin: 0 auto; padding: 24px 16px 48px; }
 
-#regions { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-bottom: 20px; }
+/* 지역 버튼 */
+#regions { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-bottom: 16px; }
 #regions button {
   border: 2px solid var(--blue);
-  background: white;
+  background: var(--surface);
   color: var(--blue);
   padding: 8px 20px;
   border-radius: 999px;
@@ -38,28 +45,71 @@ main { max-width: 960px; margin: 0 auto; padding: 24px 16px 48px; }
   cursor: pointer;
 }
 #regions button:hover { background: var(--blue-light); }
-#regions button.active { background: var(--blue); color: white; }
+#regions button.active { background: var(--blue); color: var(--surface); }
 
-.status { text-align: center; color: var(--muted); }
+.status { text-align: center; color: var(--muted); margin: 0 0 16px; }
 
+/* 지도 */
+#map {
+  height: 380px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  margin-bottom: 24px;
+  border: 2px solid var(--blue-soft);
+}
+.pin {
+  width: 18px;
+  height: 18px;
+  background: var(--blue);
+  border: 3px solid var(--surface);
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px var(--blue);
+}
+.pin.active { background: var(--blue-dark); transform: scale(1.4); }
+.leaflet-popup-content { font-family: inherit; color: var(--text); }
+.leaflet-popup-content b { color: var(--blue-dark); }
+
+/* 카드 */
 .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
 .card {
-  background: white;
-  border-radius: 14px;
-  padding: 20px;
-  border-top: 4px solid var(--blue);
-  box-shadow: 0 2px 8px rgba(30, 64, 175, 0.08);
+  display: flex;
+  flex-direction: column;
+  background: var(--surface);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  border: 2px solid transparent;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.15s, border-color 0.15s;
 }
+.card:hover { transform: translateY(-3px); }
+.card.active { border-color: var(--blue); }
+.card-top {
+  background: var(--blue-light);
+  padding: 14px 18px 12px;
+  border-bottom: 1px solid var(--blue-soft);
+}
+.card-body { padding: 14px 18px 18px; display: flex; flex-direction: column; flex: 1; }
 .kind {
   display: inline-block;
-  background: var(--blue-light);
-  color: var(--blue-dark);
-  font-size: 0.8rem;
+  background: var(--blue);
+  color: var(--surface);
+  font-size: 0.78rem;
   font-weight: 600;
   padding: 2px 10px;
   border-radius: 999px;
 }
-.card h2 { margin: 10px 0 6px; font-size: 1.2rem; }
-.card p { margin: 0 0 14px; color: var(--muted); }
-.card a { color: var(--blue); font-size: 0.9rem; text-decoration: none; }
+.card h2 { margin: 8px 0 0; font-size: 1.2rem; color: var(--blue-dark); }
+.card p { margin: 0 0 14px; color: var(--muted); flex: 1; }
+.card a { color: var(--blue); font-size: 0.9rem; font-weight: 600; text-decoration: none; }
 .card a:hover { text-decoration: underline; }
+
+.empty {
+  grid-column: 1 / -1;
+  text-align: center;
+  background: var(--surface);
+  border: 2px dashed var(--blue-soft);
+  border-radius: var(--radius);
+  padding: 32px;
+  color: var(--muted);
+}

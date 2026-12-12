@@ -11,119 +11,153 @@
       "name": "경복궁",
       "desc": "조선 왕조의 법궁, 1395년 창건",
       "kind": "궁궐",
-      "source": "https://ko.wikipedia.org/wiki/경복궁"
+      "source": "https://ko.wikipedia.org/wiki/경복궁",
+      "lat": 37.57861,
+      "lng": 126.97722
     },
     {
       "region": "서울",
       "name": "창덕궁",
       "desc": "원형이 잘 남은 유네스코 세계유산 궁궐",
       "kind": "궁궐",
-      "source": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%EC%9D%98_%EA%B4%80%EA%B4%91"
+      "source": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%EC%9D%98_%EA%B4%80%EA%B4%91",
+      "lat": 37.57948,
+      "lng": 126.99118
     },
     {
       "region": "서울",
       "name": "북촌 한옥마을",
       "desc": "경복궁과 창덕궁 사이 한옥 골목",
       "kind": "마을",
-      "source": "https://ko.wikipedia.org/wiki/북촌_한옥마을"
+      "source": "https://ko.wikipedia.org/wiki/북촌_한옥마을",
+      "lat": 37.58306,
+      "lng": 126.98361
     },
     {
       "region": "서울",
       "name": "N서울타워",
       "desc": "남산 꼭대기에서 서울 전경 감상",
       "kind": "전망대",
-      "source": "https://ko.wikipedia.org/wiki/N서울타워"
+      "source": "https://ko.wikipedia.org/wiki/N서울타워",
+      "lat": 37.55143,
+      "lng": 126.988
     },
     {
       "region": "서울",
       "name": "국립중앙박물관",
       "desc": "선사부터 근대까지 한국 유물 전시",
       "kind": "박물관",
-      "source": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%EC%9D%98_%EB%B0%95%EB%AC%BC%EA%B4%80%EA%B3%BC_%EB%AF%B8%EC%88%A0%EA%B4%80_%EB%AA%A9%EB%A1%9D"
+      "source": "https://ko.wikipedia.org/wiki/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%EC%9D%98_%EB%B0%95%EB%AC%BC%EA%B4%80%EA%B3%BC_%EB%AF%B8%EC%88%A0%EA%B4%80_%EB%AA%A9%EB%A1%9D",
+      "lat": 37.52393,
+      "lng": 126.98049
     },
     {
       "region": "서울",
       "name": "북한산",
       "desc": "서울에서 가장 높은 산, 국립공원",
       "kind": "산",
-      "source": "https://ko.wikipedia.org/wiki/북한산"
+      "source": "https://ko.wikipedia.org/wiki/북한산",
+      "lat": 37.6608,
+      "lng": 126.9933
     },
     {
       "region": "부산",
       "name": "해운대해수욕장",
       "desc": "1.5km 고운 모래의 대표 해수욕장",
       "kind": "바다",
-      "source": "https://ko.wikipedia.org/wiki/해운대"
+      "source": "https://ko.wikipedia.org/wiki/해운대",
+      "lat": 35.16083,
+      "lng": 129.16389
     },
     {
       "region": "부산",
       "name": "광안리해수욕장",
       "desc": "광안대교 야경이 보이는 반달 해변",
       "kind": "바다",
-      "source": "https://ko.wikipedia.org/wiki/수영구"
+      "source": "https://ko.wikipedia.org/wiki/수영구",
+      "lat": 35.15426,
+      "lng": 129.12049
     },
     {
       "region": "부산",
       "name": "태종대",
       "desc": "숲과 해식 절벽이 어우러진 명승",
       "kind": "명승",
-      "source": "https://ko.wikipedia.org/wiki/태종대"
+      "source": "https://ko.wikipedia.org/wiki/태종대",
+      "lat": 35.05361,
+      "lng": 129.08583
     },
     {
       "region": "부산",
       "name": "감천문화마을",
       "desc": "산비탈 동네가 예술 마을로 재생",
       "kind": "마을",
-      "source": "https://ko.wikipedia.org/wiki/부산광역시"
+      "source": "https://ko.wikipedia.org/wiki/부산광역시",
+      "lat": 35.097,
+      "lng": 129.009
     },
     {
       "region": "부산",
       "name": "자갈치시장",
       "desc": "남포동의 대표 수산물 시장",
       "kind": "시장",
-      "source": "https://ko.wikipedia.org/wiki/부산광역시의_시장_목록"
+      "source": "https://ko.wikipedia.org/wiki/부산광역시의_시장_목록",
+      "lat": 35.09667,
+      "lng": 129.03
     },
     {
       "region": "부산",
       "name": "해동용궁사",
       "desc": "기장 바닷가 바위 위의 사찰",
       "kind": "사찰",
-      "source": "https://ko.wikipedia.org/wiki/해동용궁사"
+      "source": "https://ko.wikipedia.org/wiki/해동용궁사",
+      "lat": 35.18806,
+      "lng": 129.22306
     },
     {
       "region": "강릉",
       "name": "경포대",
       "desc": "관동팔경 중 하나, 경포호 옆 누대",
       "kind": "누각",
-      "source": "https://ko.wikipedia.org/wiki/경포대"
+      "source": "https://ko.wikipedia.org/wiki/경포대",
+      "lat": 37.795,
+      "lng": 128.89667
     },
     {
       "region": "강릉",
       "name": "오죽헌",
       "desc": "신사임당과 율곡 이이가 태어난 집",
       "kind": "고택",
-      "source": "https://ko.wikipedia.org/wiki/오죽헌"
+      "source": "https://ko.wikipedia.org/wiki/오죽헌",
+      "lat": 37.77944,
+      "lng": 128.87806
     },
     {
       "region": "강릉",
       "name": "선교장",
       "desc": "99칸 규모의 조선 사대부 가옥",
       "kind": "고택",
-      "source": "https://ko.wikipedia.org/wiki/선교장"
+      "source": "https://ko.wikipedia.org/wiki/선교장",
+      "lat": 37.78667,
+      "lng": 128.88511
     },
     {
       "region": "강릉",
       "name": "정동진",
       "desc": "바다와 가장 가까운 기차역, 해돋이",
       "kind": "바다",
-      "source": "https://ko.wikipedia.org/wiki/정동진"
+      "source": "https://ko.wikipedia.org/wiki/정동진",
+      "lat": 37.69136,
+      "lng": 129.03332
     },
     {
       "region": "강릉",
       "name": "안목해변",
       "desc": "커피거리와 이어진 바닷가",
       "kind": "바다",
-      "source": "https://ko.wikipedia.org/wiki/안목해변"
+      "source": "https://ko.wikipedia.org/wiki/안목해변",
+      "lat": 37.77346,
+      "lng": 128.94726
     }
   ]
 }
