@@ -3,7 +3,8 @@
     "서울",
     "부산",
     "강릉",
-    "제주도"
+    "제주도",
+    "천안"
   ],
   "places": [
     {
@@ -158,6 +159,42 @@
       "source": "https://ko.wikipedia.org/wiki/안목해변",
       "lat": 37.77346,
       "lng": 128.94726
+    },
+    {
+      "region": "천안",
+      "name": "독립기념관",
+      "desc": "한국 독립운동 역사를 보는 박물관",
+      "kind": "박물관",
+      "source": "https://ko.wikipedia.org/wiki/독립기념관_(대한민국)",
+      "lat": 36.78358,
+      "lng": 127.22297
+    },
+    {
+      "region": "천안",
+      "name": "각원사",
+      "desc": "국내 최대급 불상이 있는 태조산 사찰",
+      "kind": "사찰",
+      "source": "https://ko.wikipedia.org/wiki/각원사",
+      "lat": 36.83454,
+      "lng": 127.19649
+    },
+    {
+      "region": "천안",
+      "name": "천안삼거리공원",
+      "desc": "능수버들로 유명한 삼남대로 분기점",
+      "kind": "공원",
+      "source": "https://ko.wikipedia.org/wiki/천안삼거리",
+      "lat": 36.78544,
+      "lng": 127.1665
+    },
+    {
+      "region": "천안",
+      "name": "천안박물관",
+      "desc": "천안의 역사와 문화를 소개하는 박물관",
+      "kind": "박물관",
+      "source": "https://ko.wikipedia.org/wiki/천안박물관",
+      "lat": 36.78661,
+      "lng": 127.16336
     }
   ]
 }
