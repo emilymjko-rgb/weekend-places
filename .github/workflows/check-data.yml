@@ -1,0 +1,16 @@
+name: 데이터 검사
+
+# PR이 열리거나 새로 올라올 때마다 장소 데이터를 검사합니다
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check-places:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: places.json 검사
+        run: python3 scripts/check_data.py
