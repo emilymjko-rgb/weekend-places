@@ -11,6 +11,9 @@ const REGION_CENTER = {
   제주도: [33.38, 126.55],
 };
 
+// 버튼에 보이는 이름 (places.json의 지역 이름은 바꾸지 않습니다)
+const REGION_LABEL = { 천안: "천안 ⭐" };
+
 const map = L.map("map").setView([36.3, 127.8], 7);
 L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
   maxZoom: 18,
@@ -34,7 +37,7 @@ function select(entry) {
 
 function showRegion(region) {
   regionsEl.querySelectorAll("button").forEach((b) => {
-    b.classList.toggle("active", b.textContent === region);
+    b.classList.toggle("active", b.dataset.region === region);
   });
   const places = data.places.filter((p) => p.region === region);
   cardsEl.innerHTML = "";
@@ -87,7 +90,8 @@ fetch("data/places.json")
     data = json;
     for (const region of data.regions) {
       const btn = document.createElement("button");
-      btn.textContent = region;
+      btn.dataset.region = region; // 데이터의 지역 이름은 그대로 두고
+      btn.textContent = REGION_LABEL[region] || region; // 화면에 보이는 글자만 바꿉니다
       btn.addEventListener("click", () => showRegion(region));
       regionsEl.appendChild(btn);
     }
