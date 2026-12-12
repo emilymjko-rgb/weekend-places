@@ -1,14 +1,20 @@
-/* 색은 모두 여기 파란색 계열 변수에서만 가져다 씁니다 */
+/* 색은 모두 여기 무지개 색 변수에서만 가져다 씁니다 */
 :root {
-  --blue: #2563eb;
-  --blue-dark: #1e40af;
-  --blue-soft: #dbeafe;
-  --blue-light: #eff6ff;
-  --bg: #f5f8ff;
+  /* 무지개 7색: 빨 주 노 초 파 남 보 (흰 글자 위에서 읽히는 진한 톤) */
+  --c1: #dc2626;
+  --c2: #c2410c;
+  --c3: #a16207;
+  --c4: #15803d;
+  --c5: #2563eb;
+  --c6: #4f46e5;
+  --c7: #7e22ce;
+  --rainbow: linear-gradient(90deg, var(--c1), var(--c2), var(--c3), var(--c4), var(--c5), var(--c6), var(--c7));
+  --region: var(--c5); /* 지금 고른 지역의 색 */
+  --bg: #fbfaff;
   --surface: #ffffff;
   --text: #1e293b;
   --muted: #64748b;
-  --shadow: 0 2px 10px rgba(30, 64, 175, 0.10);
+  --shadow: 0 2px 10px rgba(30, 41, 59, 0.10);
   --radius: 14px;
 }
 
@@ -22,8 +28,9 @@ body {
 }
 
 header {
-  background: linear-gradient(135deg, var(--blue), var(--blue-dark));
+  background: linear-gradient(rgba(15, 23, 42, 0.10), rgba(15, 23, 42, 0.10)), var(--rainbow);
   color: var(--surface);
+  text-shadow: 0 1px 3px rgba(15, 23, 42, 0.45);
   text-align: center;
   padding: 48px 16px 40px;
 }
@@ -35,17 +42,17 @@ main { max-width: 1000px; margin: 0 auto; padding: 24px 16px 48px; }
 /* 지역 버튼 */
 #regions { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-bottom: 16px; }
 #regions button {
-  border: 2px solid var(--blue);
+  border: 2px solid var(--c);
   background: var(--surface);
-  color: var(--blue);
+  color: var(--c);
   padding: 8px 20px;
   border-radius: 999px;
   font-size: 1rem;
   font-weight: 600;
   cursor: pointer;
 }
-#regions button:hover { background: var(--blue-light); }
-#regions button.active { background: var(--blue); color: var(--surface); }
+#regions button:hover { background: color-mix(in srgb, var(--c) 12%, white); }
+#regions button.active { background: var(--c); color: var(--surface); }
 
 .status { text-align: center; color: var(--muted); margin: 0 0 16px; }
 
@@ -55,19 +62,19 @@ main { max-width: 1000px; margin: 0 auto; padding: 24px 16px 48px; }
   border-radius: var(--radius);
   box-shadow: var(--shadow);
   margin-bottom: 24px;
-  border: 2px solid var(--blue-soft);
+  border: 3px solid var(--region);
 }
 .pin {
   width: 18px;
   height: 18px;
-  background: var(--blue);
+  background: var(--c);
   border: 3px solid var(--surface);
   border-radius: 50%;
-  box-shadow: 0 0 0 2px var(--blue);
+  box-shadow: 0 0 0 2px var(--c);
 }
-.pin.active { background: var(--blue-dark); transform: scale(1.4); }
+.pin.active { transform: scale(1.4); box-shadow: 0 0 0 3px var(--c), 0 0 8px var(--c); }
 .leaflet-popup-content { font-family: inherit; color: var(--text); }
-.leaflet-popup-content b { color: var(--blue-dark); }
+.leaflet-popup-content b { color: var(--text); }
 
 /* 카드 */
 .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
@@ -83,33 +90,47 @@ main { max-width: 1000px; margin: 0 auto; padding: 24px 16px 48px; }
   transition: transform 0.15s, border-color 0.15s;
 }
 .card:hover { transform: translateY(-3px); }
-.card.active { border-color: var(--blue); }
+.card.active { border-color: var(--c); }
 .card-top {
-  background: var(--blue-light);
+  background: color-mix(in srgb, var(--c) 12%, white);
   padding: 14px 18px 12px;
-  border-bottom: 1px solid var(--blue-soft);
+  border-bottom: 3px solid var(--c);
 }
 .card-body { padding: 14px 18px 18px; display: flex; flex-direction: column; flex: 1; }
 .kind {
   display: inline-block;
-  background: var(--blue);
+  background: var(--c);
   color: var(--surface);
   font-size: 0.78rem;
   font-weight: 600;
   padding: 2px 10px;
   border-radius: 999px;
 }
-.card h2 { margin: 8px 0 0; font-size: 1.2rem; color: var(--blue-dark); }
+.card h2 { margin: 8px 0 0; font-size: 1.2rem; color: var(--text); }
 .card p { margin: 0 0 14px; color: var(--muted); flex: 1; }
-.card a { color: var(--blue); font-size: 0.9rem; font-weight: 600; text-decoration: none; }
+.card a { color: var(--c); font-size: 0.9rem; font-weight: 600; text-decoration: none; }
 .card a:hover { text-decoration: underline; }
 
 .empty {
   grid-column: 1 / -1;
   text-align: center;
   background: var(--surface);
-  border: 2px dashed var(--blue-soft);
+  border: 2px dashed var(--region);
   border-radius: var(--radius);
   padding: 32px;
   color: var(--muted);
+}
+
+/* 무지개 순서로 색을 돌려 씁니다 (버튼, 카드, 지도 점이 같은 색) */
+.c1 { --c: var(--c1); }
+.c2 { --c: var(--c2); }
+.c3 { --c: var(--c3); }
+.c4 { --c: var(--c4); }
+.c5 { --c: var(--c5); }
+.c6 { --c: var(--c6); }
+.c7 { --c: var(--c7); }
+
+/* 휴대폰: 글자가 줄바꿈돼도 배너가 깨지지 않게 */
+@media (max-width: 480px) {
+  header h1 { font-size: 1.8rem; }
 }
